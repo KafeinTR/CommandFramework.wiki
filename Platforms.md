@@ -12,10 +12,3 @@
 >
 > plugin = your bukkit plugin.
 > ```
-
-***
-
-**Register a command:**
-> ```java
-> commandManager.registerCommand(command)
-> ```
